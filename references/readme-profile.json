@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 298｜Charcoal Mark: keeps the photo and reduces its subject to one small semi-abstract charcoal-and-ink mark with the lowest information that still triggers recognition — an economy of marks where every stroke shows force, direction and speed, loose on the surface but structurally accurate, with outlines that need not close and may break, drift or stay uncertain — in charcoal, graphite and ink gesture on fibrous warm white paper, with erasures, residue, shifting density and ragged edges, plus only a little low-saturation colour from the photo, isolated in extreme whitespace with a short art-archive note or number. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-298 or asks for a charcoal totem, semi-abstract ink mark or minimal gestural emblem from a photo.",
-  "short_description": "炭笔印记：把照片主体收成炭笔、石墨和墨迹留下的半抽象小印记，带擦痕与残留",
+  "short_description": "飞白黑炭痕·简笔符号提炼·画廊展品签：把照片主体收成炭笔、石墨和墨迹留下的半抽象小印记，带擦痕与残留",
   "zh-CN": {
-    "name": "炭笔印记",
+    "name": "飞白黑炭痕·简笔符号提炼·画廊展品签",
+    "old_name": "炭笔印记",
+    "open": "亮堂堂的日常物件，到了下半张就只剩粗纸上几道断续的黑炭痕，颜色几乎褪净了，像随手擦出来的旧拓印。",
+    "points": [
+      {
+        "title": "反光是拿纸面空出来的",
+        "text": "「No. 017」那张滴水龙头，开关柱和出水口抹得浓黑，机身右侧却只扫了几道细丝，大片都空着。黑块把转折顶了出来，空着的纸面就直接当成了反光。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "精致灯架硬搭粗炭弯角",
+        "text": "弯角台灯那张，几根细线规规矩矩地撑着灯罩，底座却用焦黑和浅棕斜着乱擦，还支棱出两只弯角。细线硬搭着粗炭块，一本正经里透着荒诞。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "这画面靠两样东西分工：炭墨只拿来抓骨架，用断续的炭笔干擦去抢眼，大块粗纹纸则用来托底，顺带接住飞白。写提示词的时候把这两层分开写清，再借一两笔淡色点缀一下就行。",
+    "trick_prompt": "粗纹暖白纸面大幅留白，主体画成断裂不闭合的炭笔干擦符号，带飞白与擦痕；借一两种原图淡色局部点缀，角落配细小短句注释。",
+    "when": "拍日常静物的时候用：两瓶调料、滴水龙头，或者木架上的罐子。",
     "tagline": "把照片主体收成一枚由炭笔、石墨和墨迹留下的半抽象小印记。",
     "look": "原照片保留；主体只剩能触发识别的最低信息量，从具象慢慢变成一个小图腾。每一道痕迹都要承担识别，表现力量、方向和速度，看上去松散，结构却准确；轮廓不必闭合，可以断裂、偏移、不确定。材质是炭笔、石墨、墨迹和纸纤维，局部有擦除、残留、浓淡变化和毛糙边缘，像留下了时间的痕迹。暖白纸面上以黑灰为主，只有很少一点低饱和的主题色。印记孤立在大片留白里，旁边一个短词或编号像艺术档案里的注释。",
     "traits": ["炭笔墨迹", "半抽象", "痕迹经济", "暖白纸", "符号孤立"],
