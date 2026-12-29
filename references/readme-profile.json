@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 298｜Charcoal Mark: keeps the photo and reduces its subject to one small semi-abstract charcoal-and-ink mark with the lowest information that still triggers recognition — an economy of marks where every stroke shows force, direction and speed, loose on the surface but structurally accurate, with outlines that need not close and may break, drift or stay uncertain — in charcoal, graphite and ink gesture on fibrous warm white paper, with erasures, residue, shifting density and ragged edges, plus only a little low-saturation colour from the photo, isolated in extreme whitespace with a short art-archive note or number. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-298 or asks for a charcoal totem, semi-abstract ink mark or minimal gestural emblem from a photo.",
+  "skill_description": "XXD Panel 298｜Dry-Rubbed Charcoal · Symbolic Simplification · Gallery Label: keeps the photo and reduces its subject to one small semi-abstract charcoal-and-ink mark with the lowest information that still triggers recognition — an economy of marks where every stroke shows force, direction and speed, loose on the surface but structurally accurate, with outlines that need not close and may break, drift or stay uncertain — in charcoal, graphite and ink gesture on fibrous warm white paper, with erasures, residue, shifting density and ragged edges, plus only a little low-saturation colour from the photo, isolated in extreme whitespace with a short art-archive note or number. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-298 or asks for a charcoal totem, semi-abstract ink mark or minimal gestural emblem from a photo. Formerly Charcoal Mark.",
   "short_description": "飞白黑炭痕·简笔符号提炼·画廊展品签：把照片主体收成炭笔、石墨和墨迹留下的半抽象小印记，带擦痕与残留",
   "zh-CN": {
     "name": "飞白黑炭痕·简笔符号提炼·画廊展品签",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Charcoal Mark",
+    "name": "Dry-Rubbed Charcoal · Symbolic Simplification · Gallery Label",
+    "old_name": "Charcoal Mark",
+    "open": "Bright everyday objects become a few broken charcoal marks on rough paper in the lower half, with almost all their colour rubbed away, like an old rubbing made in a few casual strokes.",
+    "points": [
+      {
+        "title": "The paper stands in for the highlights",
+        "text": "In the dripping tap image marked “No. 017”, the tap handle and spout are rubbed in deep black, while just a few fine strokes skim the right side of the body, leaving most of it blank. The dark blocks bring out the turns in the form; the empty paper itself reads as reflected light.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "Fine lamp frame meets rough charcoal horns",
+        "text": "In the curved-horn table lamp image, a few fine lines hold the shade in place with tidy precision, while the base is rubbed at an angle in sooty black and pale brown, with two curved horns jutting out. The fine lines meet rough charcoal marks, giving the whole thing a straight-faced absurdity.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "Two materials share the work in this image: charcoal marks pick out the structure, using broken, dry strokes to catch the eye; a large area of heavily textured paper supports them and lets the white gaps in the strokes show. When you write the prompt, spell out these two layers separately, then add a touch of one or two pale colours.",
+    "trick_prompt": "Warm white paper with a rough grain and generous empty space; render the subject as broken, open-ended dry charcoal symbols, with white gaps in the strokes and wipe marks; add local accents in one or two pale colours from the original photo, with a brief annotation in a corner.",
+    "when": "Use this for everyday still lifes: two condiment bottles, a dripping tap, or jars on a wooden shelf.",
     "tagline": "Reduces the subject of your photo to one small semi-abstract mark left by charcoal, graphite and ink.",
     "look": "Your photo stays; the subject keeps only the least information that still triggers recognition, turning from a likeness into a small totem. Every mark has to carry identity, showing force, direction and speed, loose on the surface but structurally accurate; outlines need not close and may break, drift or stay uncertain. The materials are charcoal, graphite, ink and paper fibre, with erasures, residue, shifting density and ragged edges that feel like traces of time. Black and grey dominate the warm white paper, with only a touch of low-saturation colour from the photo. The mark is isolated in wide whitespace, with a short word or number like a note in an art archive.",
     "traits": ["Charcoal and ink", "Semi-abstract", "Economy of marks", "Warm white paper", "Isolated symbol"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "木炭のしるし",
-    "tagline": "写真の主役を、木炭、鉛筆、墨が残した半抽象の小さなしるしにします。",
+    "name": "かすれた炭の跡・記号的なデフォルメ・ギャラリーの作品札",
+    "old_name": "木炭のしるし",
+    "open": "明るくつややかな日用品が、下半分ではざらついた紙に走る、途切れ途切れの黒い炭の跡だけになります。色はほとんど抜けて、さっとこすって写し取った古い拓本のようです。",
+    "points": [
+      {
+        "title": "紙の余白で反射を描く",
+        "text": "「No. 017」の水が滴る蛇口の絵では、ハンドルの軸と吐水口が濃い黒で塗られ、胴の右側には細い筋がいくつか走るだけで、大部分は空いています。黒い塊が形の折れ目を浮かび上がらせ、何も描かれていない紙の部分が、そのまま反射に見えます。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "細いランプの線と炭の角",
+        "text": "角のあるテーブルランプの絵では、細い線が何本もきちんと並んでシェードを支えています。台座は濃い黒と薄い茶色で斜めに乱れてこすられ、2本の角まで突き出ています。整った細線と粗い炭のかたまりがぶつかり、まじめな雰囲気にどこか不条理さがにじみます。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "この絵は、2つの要素を分けて使っています。炭の跡は骨組みをつかむためだけに使い、途切れた炭筆のかすれ塗りで目を引きます。広い範囲を占めるざらついた紙面は下地になり、かすれの白も受け止めます。プロンプトではこの2つを分けて書き、淡い色を1、2筆添えれば十分です。",
+    "trick_prompt": "ざらついた暖かみのある白い紙面に大きく余白を残す。主役は途切れて閉じない炭筆のかすれ塗りの記号として描き、かすれの白とこすれ跡を入れる。元の写真にある淡い色を1、2色、部分的に添え、隅に小さな短い注釈を置く。",
+    "when": "日用品の静物を撮るときに使えます。調味料の瓶を2本、滴る蛇口、または木の棚の上の保存容器などです。",
+    "tagline": "写真の主役を、木炭とグラファイト、墨の跡が残す半抽象の小さな印にまとめます。",
     "look": "元の写真は残し、主役は見分けがつく最小限の情報だけにして、具象から少しずつ小さなトーテムへと変えます。一本一本の跡が正体を担い、力、方向、速さを表します。表面はゆるくても構造は正確で、輪郭は閉じなくてよく、途切れ、ずれ、あいまいなままでもかまいません。素材は木炭、鉛筆、墨、紙の繊維で、ところどころに消し跡、残り、濃淡の変化、ざらついた縁があり、時間の跡のように見えます。温かな白い紙に黒とグレーが中心で、写真から取った彩度の低い色がほんの少しだけ入ります。しるしは広い余白に孤立し、アートアーカイブの注記のような短い言葉か番号が添えられます。",
-    "traits": ["木炭と墨", "半抽象", "痕跡の節約", "温かな白い紙", "孤立した記号"],
+    "traits": ["木炭と墨の跡", "半抽象", "最小限の筆跡", "暖かみのある白い紙", "孤立した記号"],
     "good": [
       "量感と姿勢がはっきりした主役：牛、海の岩、座る人、カラス",
       "重さや時間を感じる対象：古い切り株、石橋、使い込んだ素焼きの壺",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "목탄 인장",
-    "tagline": "사진 속 주인공을 목탄, 흑연, 먹이 남긴 반추상의 작은 표식으로 줄입니다.",
+    "name": "비백 목탄 자국 · 기호적 단순화 · 갤러리 작품 라벨",
+    "old_name": "목탄 인장",
+    "open": "밝고 환한 생활용품은 아래쪽 그림에서 거친 종이 위에 끊긴 검은 숯자국 몇 줄만 남아요. 색은 거의 빠져서, 대충 문질러 찍은 오래된 탁본 같아요.",
+    "points": [
+      {
+        "title": "종이의 여백으로 만든 반사광",
+        "text": "'No. 017'이 적힌 물이 떨어지는 수도꼭지 그림이에요. 손잡이 기둥과 물 나오는 곳은 짙은 검정으로 문질렀고, 몸체 오른쪽에는 가는 선 몇 줄만 쓸어 놓아 넓은 부분을 비워 뒀어요. 검은 덩어리가 꺾이는 부분을 도드라지게 하고, 빈 종이 면은 그대로 반사광이 돼요.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "정교한 조명대와 거친 목탄 뿔",
+        "text": "뿔 달린 탁상 조명 그림이에요. 가는 선 몇 줄이 갓을 반듯하게 받치지만, 받침대는 진한 검정과 옅은 갈색을 비스듬히 거칠게 문질러 표현했고, 그 위로 굽은 뿔 두 개가 솟아 있어요. 반듯한 선과 거친 숯 덩어리가 맞붙어 진지하면서도 엉뚱한 느낌을 내요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "이 그림은 두 가지가 역할을 나눠요. 목탄 자국은 뼈대만 잡고, 끊긴 선으로 표현한 목탄 연필 드라이 터치가 시선을 끌어요. 넓은 면적의 거친 종이는 바탕을 받치고, 비백도 살려 줘요. 프롬프트를 쓸 때는 이 두 층을 나눠 분명히 적고, 옅은 색을 한두 획 보태면 돼요.",
+    "trick_prompt": "거친 결의 따뜻한 흰 종이, 넓은 여백, 주인공을 끊기고 닫히지 않은 목탄 연필 드라이 터치 기호로 그리기, 비백과 문지른 자국, 원본 사진의 옅은 색 한두 가지를 일부에 더하기, 구석에 작고 짧은 문장 주석",
+    "when": "일상 정물을 찍을 때 써 보세요. 조미료 병 두 개, 물이 똑똑 떨어지는 수도꼭지, 나무 선반 위의 단지 같은 장면에 잘 맞아요.",
+    "tagline": "사진 속 주인공을 목탄과 흑연, 먹으로 남긴 작고 반추상적인 흔적 하나로 압축해요.",
     "look": "원본 사진은 남기고, 주인공은 알아보게 하는 최소한의 정보만 남겨 구상에서 작은 토템으로 서서히 바꿉니다. 자국 하나하나가 정체를 맡아 힘, 방향, 속도를 드러내며, 겉은 느슨해도 구조는 정확합니다. 윤곽은 닫히지 않아도 되고 끊기거나 어긋나거나 불확실하게 남아도 됩니다. 재료는 목탄, 흑연, 먹, 종이 섬유이며 군데군데 지운 자국, 남은 흔적, 농담 변화, 거친 가장자리가 있어 시간의 흔적처럼 보입니다. 따뜻한 흰 종이에 검정과 회색이 중심이고, 사진에서 가져온 채도 낮은 색이 아주 조금 들어갑니다. 표식은 넓은 여백에 홀로 있고, 예술 아카이브 주석 같은 짧은 단어나 번호가 붙습니다.",
-    "traits": ["목탄과 먹", "반추상", "흔적의 절약", "따뜻한 흰 종이", "고립된 심벌"],
+    "traits": ["목탄과 먹 자국", "반추상", "흔적을 아껴 쓴 표현", "따뜻한 흰 종이", "고립된 기호"],
     "good": [
       "덩어리감과 자세가 뚜렷한 주인공: 소, 바다의 바위, 앉아 있는 사람, 까마귀",
       "무게나 세월이 느껴지는 대상: 오래된 그루터기, 돌다리, 낡은 질항아리",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "علامة الفحم",
-    "tagline": "يختصر العنصر الرئيسي في صورتك في علامة صغيرة شبه مجرّدة تركها الفحم والغرافيت والحبر.",
+    "name": "آثار فحم سوداء · اختزال رمزي بخطوط بسيطة · بطاقة معرض فني",
+    "old_name": "علامة الفحم",
+    "open": "أشياء يومية مضاءة جيداً، لا يبقى منها في النصف السفلي إلا بضع علامات فحمية سوداء متقطعة على ورق خشن. كأنها طبعة قديمة مُسحت على نحو عابر، وقد كاد لونها يختفي.",
+    "points": [
+      {
+        "title": "الفراغ على الورق يصنع الانعكاس",
+        "text": "في صورة الصنبور ذي القطرة، والموسومة «No. 017»، رُسم عمود المقبض والفوهة بسواد كثيف، بينما لم تُمسح على الجانب الأيمن من جسمه إلا بضعة خيوط رفيعة، وبقيت مساحات واسعة فارغة. تُبرز الكتل السوداء انعطافات الصنبور، ويؤدي الورق الفارغ دور الانعكاس مباشرة.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "مصباح أنيق وقرنان من الفحم الخشن",
+        "text": "في صورة المصباح ذي القرنين المنحنيين، تحمل بضعة خطوط رفيعة غطاء المصباح بانتظام، أما القاعدة فمُسحت بعشوائية بخطوط مائلة من الفحم الداكن والبني الفاتح، وبرز منها قرنان معقوفان. تتجاور الخطوط الدقيقة مع كتل الفحم الخشنة، فيبدو المشهد جاداً وفيه شيء من العبث.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "يقوم هذا المشهد على تقسيم العمل بين شيئين: يُستخدم الفحم لتحديد الهيكل فقط، ويشدّ النظر فرك الفحم الجاف المتقطع. أما الورق الخشن ذو الملمس الواضح فيسند الرسم ويلتقط المساحات البيضاء التي تتركها الضربات. عند كتابة الموجّه، اذكر هاتين الطبقتين كلّاً على حدة، ثم أضف لمسة أو لمستين بلون باهت.",
+    "trick_prompt": "مساحة واسعة فارغة على ورق خشن دافئ البياض؛ ارسم العنصر الرئيسي كرمز مرسوم بفرك جاف بقلم الفحم، بخطوط متقطعة غير مغلقة، مع مساحات بيضاء وآثار مسح؛ أضف لمسات موضعية بلون أو لونين باهتين من ألوان الصورة الأصلية، وضع تعليقاً قصيراً بخط صغير في الزاوية.",
+    "when": "استخدم هذا الأسلوب عند تصوير أشياء يومية ساكنة: زجاجتي توابل، أو صنبوراً تقطر منه المياه، أو أوعية على رف خشبي.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى علامة صغيرة شبه تجريدية، تتركها آثار الفحم والغرافيت والحبر.",
     "look": "تبقى صورتك، ولا يبقى من العنصر إلا أقل قدر من المعلومات يكفي للتعرف عليه، فيتحول من شبه إلى طوطم صغير. على كل أثر أن يحمل الهوية، فيُظهر القوة والاتجاه والسرعة، مرتخياً في ظاهره دقيقاً في بنيته، والخط الخارجي لا يلزم أن ينغلق، وقد ينقطع أو ينزاح أو يبقى مبهماً. المواد فحم وغرافيت وحبر وألياف ورق، مع آثار محو وبقايا وتفاوت في الكثافة وحواف خشنة كأنها آثار الزمن. يغلب الأسود والرمادي على الورق الأبيض الدافئ، مع لمسة ضئيلة من لون قليل التشبع من الصورة. العلامة معزولة وسط فراغ واسع، ومعها كلمة قصيرة أو رقم كملاحظة في أرشيف فني.",
-    "traits": ["فحم وحبر", "شبه تجريدي", "اقتصاد الأثر", "ورق أبيض دافئ", "رمز معزول"],
+    "traits": ["آثار الفحم والحبر", "شبه تجريدي", "اقتصاد في الآثار", "ورق أبيض دافئ", "رمز معزول"],
     "good": [
       "عناصر ذات كتلة ووضعية قوية: بقرة، صخرة في البحر، شخص جالس، غراب",
       "أشياء فيها إحساس بالثقل أو العمر: جذع شجرة قديم، جسر حجري، جرّة فخار مستعملة",

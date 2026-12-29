@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 298｜Charcoal Mark
+# XXD Panel 298｜Dry-Rubbed Charcoal · Symbolic Simplification · Gallery Label
 
 **Reduces the subject of your photo to one small semi-abstract mark left by charcoal, graphite and ink.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Bright everyday objects become a few broken charcoal marks on rough paper in the lower half, with almost all their colour rubbed away, like an old rubbing made in a few casual strokes.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="The paper stands in for the highlights"><br><strong>The paper stands in for the highlights</strong><br>In the dripping tap image marked “No. 017”, the tap handle and spout are rubbed in deep black, while just a few fine strokes skim the right side of the body, leaving most of it blank. The dark blocks bring out the turns in the form; the empty paper itself reads as reflected light.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Fine lamp frame meets rough charcoal horns"><br><strong>Fine lamp frame meets rough charcoal horns</strong><br>In the curved-horn table lamp image, a few fine lines hold the shade in place with tidy precision, while the base is rubbed at an angle in sooty black and pale brown, with two curved horns jutting out. The fine lines meet rough charcoal marks, giving the whole thing a straight-faced absurdity.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Two materials share the work in this image: charcoal marks pick out the structure, using broken, dry strokes to catch the eye; a large area of heavily textured paper supports them and lets the white gaps in the strokes show. When you write the prompt, spell out these two layers separately, then add a touch of one or two pale colours.
+
+Copy this line:
+
+> Warm white paper with a rough grain and generous empty space; render the subject as broken, open-ended dry charcoal symbols, with white gaps in the strokes and wipe marks; add local accents in one or two pale colours from the original photo, with a brief annotation in a corner.
+
+**When to use it:** Use this for everyday still lifes: two condiment bottles, a dripping tap, or jars on a wooden shelf.
+
+**Formerly:** Charcoal Mark<br>**Keywords:** Charcoal and ink · Semi-abstract · Economy of marks · Warm white paper · Isolated symbol
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 298 prompt.
 
-- **What it looks like:** Your photo stays; the subject keeps only the least information that still triggers recognition, turning from a likeness into a small totem. Every mark has to carry identity, showing force, direction and speed, loose on the surface but structurally accurate; outlines need not close and may break, drift or stay uncertain. The materials are charcoal, graphite, ink and paper fibre, with erasures, residue, shifting density and ragged edges that feel like traces of time. Black and grey dominate the warm white paper, with only a touch of low-saturation colour from the photo. The mark is isolated in wide whitespace, with a short word or number like a note in an art archive.
-- **Keywords:** Charcoal and ink · Semi-abstract · Economy of marks · Warm white paper · Isolated symbol
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
